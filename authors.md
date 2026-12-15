@@ -38,18 +38,18 @@
 Source:
 [`inst/CITATION`](https://github.com/openwashdata/postfloodintervention/blob/main/inst/CITATION)
 
-Mhango E (2025). “postfloodintervention: USAID Flood Response Post
+Mhango E (2026). “postfloodintervention: USAID Flood Response Post
 Intervention Survey Data.”
 [doi:10.5281/zenodo.15837460](https://doi.org/10.5281/zenodo.15837460).
 <https://github.com/openwashdata/postfloodintervention>.
 
-    @Misc{mhango:2025,
+    @Misc{mhango:2026,
       title = {postfloodintervention: USAID Flood Response Post Intervention Survey Data},
       author = {Emmanuel Mhango},
-      year = {2025},
+      year = {2026},
       doi = {10.5281/zenodo.15837460},
       url = {https://github.com/openwashdata/postfloodintervention},
       abstract = {Post-intervention monitoring data for rural water points in the Mulanje district of Malawi, collected as part of the USAID Flood Response program during 2019-2020. The dataset includes comprehensive water point assessments covering physical condition, operational performance, hydraulic measurements, water quality parameters, and microbiological quality assessments.},
-      keywords = {open data,washdata,water points,water quality,boreholes,rehabilitation,flood response,E. coli,Malawi},
+      keywords = {open data,washdata,water points,water quality,boreholes,rehabilitation,flood response,E. coli,Malawi,flood-intervation,malawi,sanitation,wash,waterpoints},
       version = {0.1.2},
     }
