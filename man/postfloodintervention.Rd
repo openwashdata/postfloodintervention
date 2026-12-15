@@ -42,9 +42,9 @@ A tibble with 308 rows and 30 variables:
 A tibble with 257 rows and 28 variables
 \describe{
 \item{date_of_sample}{Date when the water sample was collected}
-\item{waterpoint_id}{Geographic latitude coordinate of the water point}
-\item{latitude}{Geographic longitude coordinate of the water point}
-\item{longitude}{File names or URLs of photos illustrating the current condition of the water point}
+\item{waterpoint_id}{Identifier of the water point}
+\item{latitude}{Geographic latitude coordinate of the water point}
+\item{longitude}{Geographic longitude coordinate of the water point}
 \item{operational_feel_of_pump}{Qualitative assessment of how the pump feels during operation}
 \item{time_to_pump_20_litres}{Time taken (in seconds or minutes) to pump 20 liters of water}
 \item{number_of_strokes_to_yield_water}{Number of pump strokes needed to produce water}

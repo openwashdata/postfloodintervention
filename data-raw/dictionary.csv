@@ -1,8 +1,8 @@
 directory,file_name,variable_name,variable_type,description
 data/,postfloodintervention.rda,date_of_sample,character,Date when the water sample was collected
-data/,postfloodintervention.rda,waterpoint_id,numeric,Geographic latitude coordinate of the water point
-data/,postfloodintervention.rda,latitude,numeric,Geographic longitude coordinate of the water point
-data/,postfloodintervention.rda,longitude,numeric,File names or URLs of photos illustrating the current condition of the water point
+data/,postfloodintervention.rda,waterpoint_id,numeric,Identifier of the water point
+data/,postfloodintervention.rda,latitude,numeric,Geographic latitude coordinate of the water point
+data/,postfloodintervention.rda,longitude,numeric,Geographic longitude coordinate of the water point
 data/,postfloodintervention.rda,operational_feel_of_pump,character,Qualitative assessment of how the pump feels during operation
 data/,postfloodintervention.rda,time_to_pump_20_litres,numeric,Time taken (in seconds or minutes) to pump 20 liters of water
 data/,postfloodintervention.rda,number_of_strokes_to_yield_water,numeric,Number of pump strokes needed to produce water

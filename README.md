@@ -317,7 +317,7 @@ numeric
 
 <td style="text-align:left;">
 
-Geographic latitude coordinate of the water point
+Identifier of the water point
 </td>
 
 </tr>
@@ -336,7 +336,7 @@ numeric
 
 <td style="text-align:left;">
 
-Geographic longitude coordinate of the water point
+Geographic latitude coordinate of the water point
 </td>
 
 </tr>
@@ -355,8 +355,7 @@ numeric
 
 <td style="text-align:left;">
 
-File names or URLs of photos illustrating the current condition of the
-water point
+Geographic longitude coordinate of the water point
 </td>
 
 </tr>
@@ -898,6 +897,6 @@ citation("postfloodintervention")
 #>     url = {https://github.com/openwashdata/postfloodintervention},
 #>     abstract = {Post-intervention monitoring data for rural water points in the Mulanje district of Malawi, collected as part of the USAID Flood Response program during 2019-2020. The dataset includes comprehensive water point assessments covering physical condition, operational performance, hydraulic measurements, water quality parameters, and microbiological quality assessments.},
 #>     keywords = {open data,washdata,water points,water quality,boreholes,rehabilitation,flood response,E. coli,Malawi},
-#>     version = {0.1.2},
+#>     version = {0.2.0},
 #>   }
 ```

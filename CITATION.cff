@@ -8,7 +8,7 @@ message: 'To cite package "postfloodintervention" in publications use:'
 type: dataset
 license: CC-BY-4.0
 title: 'postfloodintervention: USAID Flood Response Post Intervention Survey Data'
-version: 0.1.2
+version: 0.2.0
 doi: 10.5281/zenodo.15837460
 abstract: Post-intervention monitoring data for rural water points in the Mulanje
   district of Malawi, collected as part of the USAID Flood Response program during
@@ -22,7 +22,7 @@ authors:
   orcid: https://orcid.org/0000-0003-3197-6244
 repository-code: https://github.com/openwashdata/postfloodintervention
 url: https://github.com/openwashdata/postfloodintervention
-date-released: '2026-09-30'
+date-released: '2026-12-15'
 contact:
 - family-names: Mhango
   given-names: Emmanuel
