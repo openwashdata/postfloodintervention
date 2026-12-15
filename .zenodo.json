@@ -10,7 +10,7 @@
   ],
   "license": "cc-by-4.0",
   "keywords": ["open data", "washdata", "water points", "water quality", "boreholes", "rehabilitation", "flood response", "E. coli", "Malawi"],
-  "version": "0.1.2",
+  "version": "0.2.0",
   "communities": [
     {
       "identifier": "openwashdata"

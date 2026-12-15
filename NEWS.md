@@ -1,6 +1,10 @@
-# postfloodintervention 0.1.2
+# postfloodintervention 0.2.0
 
-* Metadata-only patch after the v0.1.1 Zenodo record, which was cut while DESCRIPTION still said 0.1.0. CITATION.cff and inst/CITATION carry the Zenodo concept DOI and declare the work as a dataset; DESCRIPTION gains keywords and the spatial and temporal coverage; the pkgdown site is configured per the openwashdata standard and deployed from gh-pages; R CMD check runs in CI. The data are unchanged.
+* The dataset is built from a new raw file and has 257 rows instead of 308.
+* The columns `submitted_on`, `water_point_name` and `photo_condition_water_point` are removed. The new column `waterpoint_id` identifies the water point.
+* `date_of_sample` is written as dd/mm/yyyy.
+* The descriptions of `waterpoint_id`, `latitude` and `longitude` in the dictionary are corrected. They were shifted by one row.
+* CITATION.cff and inst/CITATION carry the Zenodo concept DOI and declare the work as a dataset; DESCRIPTION has keywords and the coverage.
 
 # postfloodintervention 0.1.1
 
